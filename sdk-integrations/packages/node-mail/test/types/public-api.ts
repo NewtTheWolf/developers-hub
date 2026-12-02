@@ -7,6 +7,10 @@ const namespace = new MailNamespace(async (message: SendMessage) => {
 });
 void namespace;
 
+// @ts-expect-error A successful send result must include the checked response.
+const missingRaw: SendResult = { messageId: response.mid };
+void missingRaw;
+
 // @ts-expect-error The public response cannot expose a rounded numeric ID.
 response.mid = 9007199254740992;
 // @ts-expect-error A generated API object is not the namespace's public constructor contract.

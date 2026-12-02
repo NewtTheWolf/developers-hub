@@ -275,7 +275,7 @@ A successful send resolves to a `SendResult`:
 | Field | Type | Description |
 |---|---|---|
 | `messageId` | `string` | The message id (`mid`). |
-| `raw` | `SendResponse` (optional) | Checked success fields: `{ mid: string, message?: string }`. Unknown wire fields are omitted. |
+| `raw` | `SendResponse` | Checked success fields: `{ mid: string, message?: string }`. Unknown wire fields are omitted. |
 
 > **`messageId` is a string on purpose.** TurboSMTP message ids are 64-bit and exceed JavaScript's
 > safe integer range, so parsing them as a `number` silently corrupts the value. The SDK returns the

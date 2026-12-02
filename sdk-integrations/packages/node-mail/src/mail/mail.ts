@@ -64,7 +64,7 @@ export interface SendResult {
   /** The exact message id (`mid`), never a rounded JavaScript number. */
   messageId: string;
   /** Checked success fields. Unknown wire fields are omitted. */
-  raw?: SendResponse;
+  raw: SendResponse;
 }
 
 const B64 = 'ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/';
